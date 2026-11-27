@@ -29,9 +29,12 @@ GameCode-Setup.exe installer.
 3. Run `python3 apply-patches.py` once from the repository root.
 4. Run `bun install`, then `bun typecheck` in packages/core,
    packages/tui, and packages/cli.
-5. Build with `OPENCODE_VERSION=1.0.0 bun run script/build.ts
+5. Build with `OPENCODE_VERSION=2.4.1 bun run script/build.ts
    --single --skip-install --skip-web-ui` from packages/cli, then
    build the Windows binary with OPENCODE_TARGET=windows-x64.
+   The version must be 2.4.1, the true upstream version: Zen's free
+   tier refuses clients older than OpenCode 1.18.0, so a 1.0.0
+   client cannot make any free-tier model call.
 6. Build the installer with makensis from installer/gamecode.nsi.
 
 ## What is not here, on purpose

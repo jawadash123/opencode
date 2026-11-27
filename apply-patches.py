@@ -384,7 +384,7 @@ TITLE_FIXES = [
     # 15. OSC 7501 app field (invisible terminal record, not screen text) and
     # the LSP client name. Both were still "opencode" in the raw output.
     ("packages/tui/src/context/program-status.ts", 'const APP = "opencode"', 'const APP = "gamecode"', 1),
-    ("packages/tui/src/context/editor.ts", 'clientInfo: { name: "opencode", version: "0.0.0" }', 'clientInfo: { name: "gamecode", version: "1.0.0" }', 1),
+    ("packages/tui/src/context/editor.ts", 'clientInfo: { name: "opencode", version: "0.0.0" }', 'clientInfo: { name: "gamecode", version: "2.4.1" }', 1),
     ("packages/tui/src/util/presentation.ts", 'row("Continue", `opencode -s ${input.session.sessionID}`)', 'row("Continue", `gamecode -s ${input.session.sessionID}`)', 1),
 ]
 
