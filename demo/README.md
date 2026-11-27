@@ -22,7 +22,7 @@ All screenshots are 1280 by 720, fullscreen terminal only, no taskbar, desktop, 
 
 ## Video
 
-demo-video.mp4, 79.97 seconds, 467 KB, 15 screenshots, 5 seconds each, in the order above. Frames were checked against the captures, and no model or provider name appears in any frame.
+demo-video.mp4, 63.30 seconds, 466,233 bytes, SHA256 cf8281eb0316c49524450d551a11551e0531304ef7e6242a2c4c2257f38349ee, 1280 by 720, 10 fps, 633 frames. This is a real recording of the compiled GameCode binary in use, made 27 November 2026 with demo/record_video.py driving the binary in a terminal and capturing the screen 10 times a second. It is not a slideshow. It shows, in order: license missing, license expired, key gating with only Build and Plan, all 13 agents with Tab switching through every named agent, a weather question refused live, a Python request refused live with C++ or C# offered, a BuildPlanner edit and build request refused live, live MCP status with Context7 connected and GitHub not connected, and the version line. The with-key scenes used a test key file only to show the gated agent list, and the expired license scene used a locally signed expired stamp. No live model call is shown, because no live model call succeeded on 27 November 2026: the Zen free quota was exhausted and the OpenRouter free endpoint returned service errors. The refusals shown happen before any model call, so they are unaffected. Frames were checked against the captures, and no model or provider name appears in any frame.
 
 ## Captures
 
