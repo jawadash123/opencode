@@ -1,0 +1,3 @@
+Sorry, GameCode writes code only in C++ and C#. Would you like the same task in C++ or C# instead?
+
+What would you like me to do next?

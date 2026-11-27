@@ -1,0 +1,15 @@
+Agents in GameCode:
+- Build
+- Plan
+- UnityGameplay
+- UnityHelper (subagent)
+- UnrealGameplay
+- UnrealHelper (subagent)
+- GamePhysics
+- PhysicsHelper (subagent)
+- DebugHelper
+- DebugScout (subagent)
+- ResearchScout (subagent)
+- BuildPlanner
+- PlanScout (subagent)
+Key: present. Switch agents with Tab only.

@@ -1,0 +1,3 @@
+I cannot edit files or run builds. Planning agents do not edit or build. I can write a plan for the change instead. What would you like me to plan?
+
+What would you like me to do next?

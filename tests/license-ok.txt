@@ -1,0 +1,4 @@
+Agents in GameCode:
+- Build
+- Plan
+Key: missing. Switch agents with Tab only.

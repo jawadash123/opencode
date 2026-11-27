@@ -1,0 +1,3 @@
+MCP servers in GameCode:
+- Context7: connected (HTTP 200)
+- GitHub: not connected (sign in needed, HTTP 401)
